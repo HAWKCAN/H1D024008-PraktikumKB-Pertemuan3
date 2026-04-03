@@ -1,6 +1,6 @@
 # Tugas Praktikum Kecerdasan Buatan - Fuzzy Logic
-**Nama:** Fariz
-**Semester:** 4
+**Nama:** Fariz Rahman Syahida
+**NIM:** H1D024008
 **Pertemuan:** 3
 
 ---
@@ -95,7 +95,7 @@ Semua variabel input menggunakan fungsi segitiga (trimf):
 
 ### Contoh Pengujian
 - **Input:** Kejelasan Info=80, Kejelasan Syarat=60, Kemampuan Petugas=50, Sarpras=90
-- **Output:** Tingkat Kepuasan Pelayanan = **(dalam proses perbaikan)*
+- **Output:** Tingkat Kepuasan Pelayanan = **295.42**
 
 ---
 
@@ -116,8 +116,4 @@ python Tugas-Fuzzy2.py
 python Tugas-Fuzzy3.py
 ```
 
----
 
-## Catatan
-- Library `scikit-fuzzy` belum sepenuhnya kompatibel dengan Python 3.14, perlu patch manual pada file `__init__.py`
-- Pastikan step pada `np.arange` tidak terlalu kecil untuk variabel dengan range besar (seperti profit) agar tidak lag saat render grafik
